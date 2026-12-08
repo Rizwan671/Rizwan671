@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Rizwan Arain 👋
 
-<!--
-**Rizwan671/Rizwan671** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter Developer** building fast, cross-platform mobile apps.
 
-Here are some ideas to get you started:
+### 🔭 Currently working on
+- **Path2Pass**: a Flutter app (user + admin flavors) on Supabase & Cloudflare R2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech stack
+Flutter · Dart · Supabase · PostgreSQL · Firebase · Cloudflare R2 · Git
+
+### 💡 What I do
+- Cross-platform apps for Android & iOS
+- Backend integration, auth, storage & real-time data
+- Clean, responsive UI/UX
+
+### 📫 Let's connect
+Open to collaborations & freelance Flutter projects.
