@@ -1,17 +1,35 @@
 # Hi, I'm Rizwan Arain 👋
 
-**Flutter Developer** building fast, cross-platform mobile apps.
+**Flutter & Android Developer** — I build production apps for students, clinics, lawyers and small businesses: from mobile apps and admin panels to desktop tools.
 
-### 🔭 Currently working on
-- **Path2Pass**: a Flutter app (user + admin flavors) on Supabase & Cloudflare R2
+- 📱 10+ apps built end-to-end: UI, backend, auth, payments, notifications and release
+- 🎯 Focus: EdTech, Healthcare, LegalTech and Marketplaces
+- 🤝 Open to freelance and full-time Flutter / Android work
 
-### 🛠 Tech stack
-Flutter · Dart · Supabase · PostgreSQL · Firebase · Cloudflare R2 · Git
+## 🚀 Featured Projects
 
-### 💡 What I do
-- Cross-platform apps for Android & iOS
-- Backend integration, auth, storage & real-time data
-- Clean, responsive UI/UX
+_Source code is private (client work). Demos available on request._
 
-### 📫 Let's connect
-Open to collaborations & freelance Flutter projects.
+| Project | What it does | Stack |
+|---|---|---|
+| **Path2Pass** | Exam-prep platform: student + admin apps, MCQ practice, mock exams, stats, PDF resources | Flutter · Supabase · Cloudflare R2 |
+| **FCPS Mastery** | Medical exam (FCPS) prep app with admin panel and notifications | Flutter · Supabase · Firebase |
+| **ApexQBank** | Question-bank app: courses, quizzes, rankings, progress, in-app payments | Java · Firebase · Play Billing |
+| **One Paper Hub** | Past-papers app with admin and user flavors, Urdu support | Flutter · Supabase · MVVM |
+| **Result Management System** | Desktop app for a military training institute: courses, evaluations, attendance, reports, Excel export | Flutter Desktop · SQL Server |
+| **Enlighten Care** | Therapy-centre manager: children, therapists, session slots, invoices, reminders | Java · Android · WorkManager |
+| **Advocate Pocket Office** | Lawyer's case diary with automatic case-status updates and statistics | Java · Retrofit · WorkManager |
+| **DarziOnline** | Tailoring marketplace: customers, tailors and riders, bidding, order tracking | Java · Supabase · FCM |
+| **KidSafe** | Parental-control app with PIN lock and a native engine | Flutter · Kotlin |
+| **CSV Generator** | Windows desktop tool to build and export CSV data | Flutter Desktop |
+
+## 🛠 Tech Stack
+
+**Mobile & Desktop:** Flutter, Dart, Java, Kotlin, Android SDK, Flutter Desktop (Windows)  
+**Backend & Cloud:** Supabase (PostgreSQL, Auth, Edge Functions, RLS), Firebase (Auth, Firestore, FCM, Crashlytics), Cloudflare R2, SQL Server  
+**Architecture:** MVVM, Provider, multi-flavor apps (user / admin)  
+**Tools:** Git, GitHub, Android Studio, VS Code, Google Play Console
+
+## 📫 Let's Connect
+
+Have an app idea or need a Flutter / Android developer? Open an issue here or reach out via my profile.
