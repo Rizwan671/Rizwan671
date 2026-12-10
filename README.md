@@ -1,6 +1,6 @@
 # Hi, I'm Rizwan Arain 👋
 
-**Flutter & Android Developer** — I build production apps for students, clinics, lawyers and small businesses: from mobile apps and admin panels to desktop tools.
+**Flutter & Android Developer** — I build production apps for students, clinics, lawyers and small businesses: from mobile apps and admin panels to desktop tools and off-grid IoT systems.
 
 - 📱 10+ apps built end-to-end: UI, backend, auth, payments, notifications and release
 - 🎯 Focus: EdTech, Healthcare, LegalTech and Marketplaces
@@ -12,6 +12,7 @@ _Source code is private (client work). Demos available on request._
 
 | Project | What it does | Stack |
 |---|---|---|
+| **RohiTrack** | Off-grid rally telemetry: cars send encrypted GPS over LoRa radio to race control — live tracking, timing, geofence penalties, crash/SOS alerts and medical dispatch, no mobile network needed | Flutter · Dart server · LoRa · WebSocket |
 | **Path2Pass** | Exam-prep platform: student + admin apps, MCQ practice, mock exams, stats, PDF resources | Flutter · Supabase · Cloudflare R2 |
 | **FCPS Mastery** | Medical exam (FCPS) prep app with admin panel and notifications | Flutter · Supabase · Firebase |
 | **ApexQBank** | Question-bank app: courses, quizzes, rankings, progress, in-app payments | Java · Firebase · Play Billing |
@@ -26,7 +27,8 @@ _Source code is private (client work). Demos available on request._
 ## 🛠 Tech Stack
 
 **Mobile & Desktop:** Flutter, Dart, Java, Kotlin, Android SDK, Flutter Desktop (Windows)  
-**Backend & Cloud:** Supabase (PostgreSQL, Auth, Edge Functions, RLS), Firebase (Auth, Firestore, FCM, Crashlytics), Cloudflare R2, SQL Server  
+**Backend & Cloud:** Supabase (PostgreSQL, Auth, Edge Functions, RLS), Firebase (Auth, Firestore, FCM, Crashlytics), Cloudflare R2, SQL Server, Dart server (REST + WebSocket, SQLite)  
+**IoT:** LoRa radio links, AES-encrypted packets, USB serial devices, GPS tracking  
 **Architecture:** MVVM, Provider, multi-flavor apps (user / admin)  
 **Tools:** Git, GitHub, Android Studio, VS Code, Google Play Console
 
